@@ -1,0 +1,78 @@
+:root {
+    --clr-bg: hsl(212, 45%, 89%);
+    --clr-white: hsl(0, 0%, 100%);
+    --clr-blue: hsl(217, 100%, 50%);
+    --clr-title: hsl(218, 44%, 22%);
+    --clr-text: hsl(216, 15%, 48%);
+}
+body{
+    background-color: var(--clr-bg);
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    padding: 1.25rem 48.5rem;
+}
+
+.outfit-title {
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bolder ;
+  font-style: normal;
+}
+.outfit-description{
+  font-family: "Outfit", sans-serif;
+  font-size: 0.9375rem;
+  color: var(--clr-text);
+  margin: 0;
+}
+@keyframes card-fly {
+    0%{
+        transform: translateY(0);
+    }
+    50%{
+        transform: translateY(-15px);
+    }
+    100%{
+        transform: translateY(0);
+    }
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: clamp(280px, 100%, 320px);
+    padding: 16px;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 25px;
+    border-bottom: solid 6px var(--clr-blue);
+    box-shadow: 0px 0px 0px 0px hsl(212, 45%, 89%);
+    transition: box-shadow 0.5s ease;
+    text-align: center;
+}
+.card:hover{
+    box-shadow: 0px -1px 100px hsl(217, 100%, 50%);
+}
+@media (prefers-reduced-motion: reduce) {
+    .card, .image, .title {
+        animation: none;
+        transition: none;
+    }
+}
+.image{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    transition: transform 0.6s ease;
+}
+.image:hover{
+    transform: scale(0.95);
+}
+.title{
+    color: hsl(218, 44%, 22%);
+    font-size: 22px;
+    margin: 20px 0 10px;
+    animation: card-fly 4s ease-in-out infinite;
+}

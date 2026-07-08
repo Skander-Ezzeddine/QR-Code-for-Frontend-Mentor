@@ -1,0 +1,4 @@
+Here is an adaptive QR code card component that was developed as an educational task for practicing CSS layout skills.
+ It was designed based on the Frontend Mentor task and aimed at designing an elegant centered card with Flexbox without using absolute positioning that ensures the smooth adaptation of the layout in terms of mobile,
+ tablet, and desktop screens. The project includes some interesting UI elements like a glow effect that appears when you hover over the card, an image animation on hover,
+ and a floating animation of the title text. Developing this project was helpful in understanding the difference between the document flow and absolute positioning.
